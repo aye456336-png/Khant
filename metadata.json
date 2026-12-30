@@ -1,0 +1,6 @@
+{
+  "name": "KillerBoss Crack",
+  "description": "Live WinGo 1M history tracker and heuristic pattern analyzer with real-time IST countdown, multi-signal consensus, and session accuracy log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
